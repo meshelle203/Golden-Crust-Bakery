@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Place an order or ask a question at Golden Crust Bakery.">
+  <title>Golden Crust Bakery | Order</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/nav.js" defer></script>
+  <script src="js/form.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/wheat.svg" alt="" width="36" height="36">
+        <span>Golden Crust Bakery</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="visually-hidden">Toggle navigation menu</span>
+        <span aria-hidden="true">&#9776;</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html" aria-current="page">Order</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container section narrow" aria-labelledby="order-heading">
+      <h1 id="order-heading">Let's bake something for you</h1>
+      <p class="lead">Tell us what you'd like and when you need it. A real person, usually Ama, will write back within a day.</p>
+
+      <form id="order-form" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+          <p class="error" id="name-error" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+          <p class="error" id="email-error" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="topic">What is this about?</label>
+          <select id="topic" name="topic" required aria-describedby="topic-error">
+            <option value="">Choose an option</option>
+            <option value="daily">Daily bread or pastry order</option>
+            <option value="cake">Custom cake</option>
+            <option value="catering">Event catering</option>
+            <option value="question">A question</option>
+          </select>
+          <p class="error" id="topic-error" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="message">Details <span class="hint">(at least 10 characters)</span></label>
+          <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+          <p class="error" id="message-error" aria-live="polite"></p>
+        </div>
+
+        <button type="submit" class="button">Send order</button>
+        <p id="form-success" class="success" role="status" hidden>Thank you! We've got your details and will be in touch soon. (This demo form doesn't send data anywhere yet.)</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Golden Crust Bakery. Sample project for a web development capstone.</p>
+      <p><a href="index.html">Back to home</a></p>
+    </div>
+  </footer>
+</body>
+</html>

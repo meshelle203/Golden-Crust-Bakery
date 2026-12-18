@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the Golden Crust Bakery menu of breads, pastries and cakes.">
+  <title>Golden Crust Bakery | Menu</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/nav.js" defer></script>
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/wheat.svg" alt="" width="36" height="36">
+        <span>Golden Crust Bakery</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="visually-hidden">Toggle navigation menu</span>
+        <span aria-hidden="true">&#9776;</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" aria-current="page">Menu</a></li>
+          <li><a href="contact.html">Order</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container section" aria-labelledby="menu-heading">
+      <h1 id="menu-heading">Our menu</h1>
+      <p class="lead">Here's what is coming out of the oven. Pick a category to narrow it down. Prices are samples, shown in Ghana cedis.</p>
+
+      <div class="filters" role="group" aria-label="Filter menu by category">
+        <button class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" data-filter="bread" aria-pressed="false">Breads</button>
+        <button class="filter-btn" data-filter="pastry" aria-pressed="false">Pastries</button>
+        <button class="filter-btn" data-filter="cake" aria-pressed="false">Cakes</button>
+      </div>
+      <p id="filter-status" class="visually-hidden" aria-live="polite"></p>
+
+      <div class="card-grid" id="menu-list">
+        <article class="card menu-item" data-category="bread">
+          <img src="images/bread.svg" alt="Illustration of a round sourdough loaf with scored top" width="320" height="180">
+          <h2>Sourdough loaf</h2>
+          <p class="meta">Bread &middot; GH₵ 35</p>
+          <p>Made with a starter we've fed for five years. Slow-fermented for 24 hours, with a crackly crust and a chewy middle.</p>
+        </article>
+        <article class="card menu-item" data-category="bread">
+          <img src="images/bread.svg" alt="Illustration of a golden loaf of bread" width="320" height="180">
+          <h2>Soft sandwich loaf</h2>
+          <p class="meta">Bread &middot; GH₵ 25</p>
+          <p>Soft, pillowy and perfect for toast. It's the loaf our regulars take home for the school lunchboxes.</p>
+        </article>
+        <article class="card menu-item" data-category="pastry">
+          <img src="images/croissant.svg" alt="Illustration of a golden crescent-shaped croissant" width="320" height="180">
+          <h2>Butter croissant</h2>
+          <p class="meta">Pastry &middot; GH₵ 15</p>
+          <p>Folded and rolled by hand with real butter. Best eaten within the hour, though we know you'll try to wait.</p>
+        </article>
+        <article class="card menu-item" data-category="pastry">
+          <img src="images/croissant.svg" alt="Illustration of a golden baked pastry" width="320" height="180">
+          <h2>Cinnamon roll</h2>
+          <p class="meta">Pastry &middot; GH₵ 18</p>
+          <p>Warm, sticky and a little messy. Bring a napkin.</p>
+        </article>
+        <article class="card menu-item" data-category="cake">
+          <img src="images/cake.svg" alt="Illustration of a two-layer chocolate cake with a cherry on top" width="320" height="180">
+          <h2>Chocolate cake</h2>
+          <p class="meta">Cake &middot; from GH₵ 120</p>
+          <p>Deep, rich chocolate with silky ganache. It's our most requested cake, so please order a day ahead.</p>
+        </article>
+        <article class="card menu-item" data-category="cake">
+          <img src="images/cake.svg" alt="Illustration of a layered celebration cake with a cherry" width="320" height="180">
+          <h2>Birthday cake</h2>
+          <p class="meta">Cake &middot; from GH₵ 150</p>
+          <p>Tell us who it's for and what they love, and we'll design it together. Flavours and decoration are all up to you.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Golden Crust Bakery. Sample project for a web development capstone.</p>
+      <p><a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>
